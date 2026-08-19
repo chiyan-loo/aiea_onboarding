@@ -1,0 +1,46 @@
+[
+  {
+    "id": "FamilyKB_1",
+    "context": "John is a parent of Mary. John is a parent of Peter. Susan is a parent of Mary. Susan is a parent of Peter. Mary is a parent of Alice. Mary is a parent of Bob. Peter is a parent of Carol. Alice is a parent of David. Bob is a parent of Emma. Carol is a parent of Frank. If someone is a parent of a person who is a parent of a third person, then the first person is a grandparent of the third person. If two people have the same parent, then they are siblings. A parent of a person is an ancestor of that person. If someone is a parent of an ancestor of a person, then that someone is also an ancestor of that person.",
+    "question": "Based on the above information, is the following statement true, false, or uncertain? John is a grandparent of Alice.",
+    "options": [
+      "A) True",
+      "B) False",
+      "C) Uncertain"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "FamilyKB_2",
+    "context": "John is a parent of Mary. John is a parent of Peter. Susan is a parent of Mary. Susan is a parent of Peter. Mary is a parent of Alice. Mary is a parent of Bob. Peter is a parent of Carol. Alice is a parent of David. Bob is a parent of Emma. Carol is a parent of Frank. If someone is a parent of a person who is a parent of a third person, then the first person is a grandparent of the third person. If two people have the same parent, then they are siblings. A parent of a person is an ancestor of that person. If someone is a parent of an ancestor of a person, then that someone is also an ancestor of that person.",
+    "question": "Based on the above information, is the following statement true, false, or uncertain? Alice is a sibling of Bob.",
+    "options": [
+      "A) True",
+      "B) False",
+      "C) Uncertain"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "FamilyKB_3",
+    "context": "John is a parent of Mary. John is a parent of Peter. Susan is a parent of Mary. Susan is a parent of Peter. Mary is a parent of Alice. Mary is a parent of Bob. Peter is a parent of Carol. Alice is a parent of David. Bob is a parent of Emma. Carol is a parent of Frank. If someone is a parent of a person who is a parent of a third person, then the first person is a grandparent of the third person. If two people have the same parent, then they are siblings. A parent of a person is an ancestor of that person. If someone is a parent of an ancestor of a person, then that someone is also an ancestor of that person.",
+    "question": "Based on the above information, is the following statement true, false, or uncertain? John is an ancestor of Frank.",
+    "options": [
+      "A) True",
+      "B) False",
+      "C) Uncertain"
+    ],
+    "answer": "A"
+  },
+  {
+    "id": "FamilyKB_4",
+    "context": "John is a parent of Mary. John is a parent of Peter. Susan is a parent of Mary. Susan is a parent of Peter. Mary is a parent of Alice. Mary is a parent of Bob. Peter is a parent of Carol. Alice is a parent of David. Bob is a parent of Emma. Carol is a parent of Frank. If someone is a parent of a person who is a parent of a third person, then the first person is a grandparent of the third person. If two people have the same parent, then they are siblings. A parent of a person is an ancestor of that person. If someone is a parent of an ancestor of a person, then that someone is also an ancestor of that person.",
+    "question": "Based on the above information, is the following statement true, false, or uncertain? Mary is an ancestor of Frank.",
+    "options": [
+      "A) True",
+      "B) False",
+      "C) Uncertain"
+    ],
+    "answer": "C"
+  }
+]
