@@ -1,5 +1,7 @@
 # Task 5
 
+I reproduced the Logic-LLM paper (https://arxiv.org/abs/2305.12295) and ran queries based on a kb I made.
+
 ## Setup
 
 ```bash
@@ -26,3 +28,8 @@ I had Claude generate synthetic question and answer data based on my KB from tas
 - error because gpt-4 put all facts into one line which doesn't work the Logic-LM's parser
 - tried using the self refinement but doesn't work
 - just used a newer and stronger model gpt-5.6-luna and it parsed correctly
+
+
+### Github
+
+https://github.com/chiyan-loo/aiea_onboarding
