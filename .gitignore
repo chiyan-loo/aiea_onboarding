@@ -6,3 +6,5 @@ task_3
 __pycache__
 task_8/.venv
 task_9/.venv
+
+.gitignore
