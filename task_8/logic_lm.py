@@ -1,8 +1,7 @@
 """Logic-LM reimplemented in LangChain with a Prolog symbolic solver
 
 From two modules of the original repo (task_5/Logic-LLM):
-  1. Problem Formulator (models/logic_program.py) LLM turns the problem and
-     question into symbolic program plus a query.
+  1. Problem Formulator (models/logic_program.py) LLM turns the problem and question into symbolic program plus a query.
   2. Symbolic Reasoner (models/symbolic_solvers/*) runs that program with janus
 
 The paper's Self-Refiner is left out for simplicity.
